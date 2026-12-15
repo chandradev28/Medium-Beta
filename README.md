@@ -25,7 +25,7 @@ This public repository is the home for Medium beta releases and user documentati
 
 ## Download
 
-**The first public APK has not been published yet.** When it is ready, you will find it under [Releases](https://github.com/chandradev28/Medium-Beta/releases). You can also visit the [Medium website](https://medium-15r.pages.dev/).
+**[Download Medium 1.0.0 Beta 1](https://github.com/chandradev28/Medium-Beta/releases/download/v1.0.0-beta.1/Medium.apk)** for Android. View the [release notes and checksum](https://github.com/chandradev28/Medium-Beta/releases/tag/v1.0.0-beta.1), or visit the [Medium website](https://medium-15r.pages.dev/).
 
 ## Features
 
@@ -45,7 +45,7 @@ Audio quality, lyrics and offline availability depend on the track, your source 
 
 ## Getting started
 
-Once an APK is available, download it from this repository's [Releases](https://github.com/chandradev28/Medium-Beta/releases) page and install it on your Android phone. If Android asks, allow APK installation for the browser or file manager you used.
+Download **Medium.apk** from this repository's [Releases](https://github.com/chandradev28/Medium-Beta/releases) page and install it on your Android phone. If Android asks, allow APK installation for the browser or file manager you used.
 
 ### Choose where your music comes from
 
