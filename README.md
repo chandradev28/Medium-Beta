@@ -19,7 +19,7 @@
 
 ## About
 
-Medium brings lossless playback, synced lyrics and the music sources you choose into one Android player. Connect your Qobuz account, configure compatible music add-ons, or listen to files stored on your phone.
+Medium brings lossless playback, synced lyrics and the music sources you choose into one Android player. Bring your own Qobuz token, configure compatible music add-ons, or listen to files stored on your phone.
 
 This public repository is the home for Medium beta releases and user documentation. The app's source code is currently private.
 
@@ -32,7 +32,7 @@ This public repository is the home for Medium beta releases and user documentati
 | Feature | What it does |
 | --- | --- |
 | Hi-Res Lossless Audio | Play music in up to 24-bit FLAC. |
-| Multiple Music Sources | Connect your Qobuz account or use compatible music add-ons. |
+| Multiple Music Sources | Bring your own Qobuz token or use compatible music add-ons. |
 | Offline Listening | Download songs, albums and playlists for offline playback. |
 | Synced Lyrics | Follow lyrics in real time as your music plays. |
 | Spotify Playlist Import | Bring your favourite public Spotify playlists into Medium. |
@@ -49,7 +49,7 @@ Download **Medium.apk** from this repository's [Releases](https://github.com/cha
 
 ### Choose where your music comes from
 
-- **Qobuz account** — Connect your account in Medium, then browse and play the music available through it. Your account needs the access required by Qobuz.
+- **Qobuz token** — Bring your own Qobuz token and add it in Medium to browse and play the music available through it. Playback depends on the access provided by your token.
 - **Music add-ons** — Configure a compatible add-on using the setup instructions provided by its developer. Complete any account or provider setup it requires, then use that source for playback in Medium.
 - **Local files** — Choose the folders containing your music and grant file access when prompted. You can then browse and play those files in Medium.
 
