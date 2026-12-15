@@ -14,6 +14,9 @@
   <a href="#credits">Credits</a>
 </p>
 
+> **Beta notice**
+> Medium is currently in beta and under active development. This version may contain bugs, incomplete features and changes between updates. Stable releases are planned for the future.
+
 ## About
 
 Medium brings lossless playback, synced lyrics and the music sources you choose into one Android player. Connect your Qobuz account, configure compatible music add-ons, or listen to files stored on your phone.
