@@ -25,7 +25,7 @@ This public repository is the home for Medium beta releases and user documentati
 
 ## Download
 
-**[Download Medium 1.0.0 Beta 1](https://github.com/chandradev28/Medium-Beta/releases/download/v1.0.0-beta.1/Medium.apk)** for Android. View the [release notes and checksum](https://github.com/chandradev28/Medium-Beta/releases/tag/v1.0.0-beta.1), or visit the [Medium website](https://medium-15r.pages.dev/).
+**[Download Medium 1.0.0 Beta 2](https://github.com/chandradev28/Medium-Beta/releases/download/v1.0.0-beta.2/Medium.apk)** for Android. View the [release notes and checksum](https://github.com/chandradev28/Medium-Beta/releases/tag/v1.0.0-beta.2), or visit the [Medium website](https://medium-15r.pages.dev/).
 
 ## Features
 
